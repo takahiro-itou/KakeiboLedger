@@ -3,7 +3,6 @@
 
   <ItemGroup>
     <Compile Include="MainWindow.xaml.vb" />
-    <Compile Include="MySampleModel.vb" />
   </ItemGroup>
 
   <ItemGroup>
@@ -12,7 +11,9 @@
     <EmbeddedResource Include="Lang\Strings.ja.resx" />
     -->
 
+    <!--
     <Compile Include="Lang\Strings.Designer.vb" />
+    -->
   </ItemGroup>
 
 </Project>
