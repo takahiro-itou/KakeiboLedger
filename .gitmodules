@@ -1,6 +1,6 @@
 [submodule "Core"]
 	path = Core
-	url  = ../LibraryTemplate.git
-[submodule "WpfControl"]
-	path = WpfControl
-	url  = ../../takahiro-itou/WpfControlLibrary.git
+	url  = ../KakeiboLedgerLib.git
+[submodule "WpfHelper"]
+	path = WpfHelper
+	url  = ../KakeiboWpfHelper.git
