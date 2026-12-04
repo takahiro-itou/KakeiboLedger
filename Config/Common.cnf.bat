@@ -1,3 +1,3 @@
 
-set  solution=SampleView
+set  solution=KakeiboLedger
 set  config="Release"
