@@ -2,7 +2,7 @@
 	path = Core
 	url  = ../KakeiboLedgerLib.git
 [submodule "WpfHelper"]
-	path = WpfHelper
+	path = WpfModules
 	url  = ../KakeiboWpfHelper.git
 [submodule "Wrapper"]
 	path = Wrapper
