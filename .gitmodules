@@ -4,3 +4,6 @@
 [submodule "WpfHelper"]
 	path = WpfHelper
 	url  = ../KakeiboWpfHelper.git
+[submodule "Wrapper"]
+	path = Wrapper
+	url  = ../KakeiboWrapper.git
