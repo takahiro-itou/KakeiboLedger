@@ -1,7 +1,23 @@
-﻿
+﻿''  -*-  coding: utf-8-with-signature-unix;                 ''
+''************************************************************************
+''                                                                      ''
+''                  ---   Kakeibo Ledger Project   ---                  ''
+''                                                                      ''
+''          Copyright (C), 2017-2026, Takahiro Itou                     ''
+''          All Rights Reserved.                                        ''
+''                                                                      ''
+''          License: (See COPYING and LICENSE files)                    ''
+''          GNU Affero General Public License (AGPL) version 3,         ''
+''          or (at your option) any later version.                      ''
+''                                                                      ''
+''************************************************************************
+
 Imports System
 Imports System.Windows
 Imports System.Windows.Media.Imaging
+
+
+Namespace  Global.KakeiboView
 
 
 Public Class MainWindow
@@ -39,3 +55,5 @@ End Sub
 
 
 End Class
+
+End Namespace

@@ -4,8 +4,8 @@
   <PropertyGroup>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <OutputType>WinExe</OutputType>
-    <Platforms>x64;x86</Platforms>
-    <RootNamespace>ViewVb</RootNamespace>
+    <Platforms>x86;x64</Platforms>
+    <RootNamespace>KakeiboView</RootNamespace>
     <TargetFrameworks>
       net48;
     </TargetFrameworks>
@@ -18,9 +18,7 @@
     <ProjectReference Include="..\Wrapper\Wrapper.Net48.vcxproj" />
   </ItemGroup>
   <ItemGroup>
-    <!--
-    <ProjectReference Include="..\WpfControl\WpfControl.NetOld.csproj" />
-    -->
+    <ProjectReference Include="..\WpfModules\KakeiboWpfHelper.NetOld.csproj" />
   </ItemGroup>
 
   <Import Project="$(MSBuildThisFileDirectory)\Targets.props" />
